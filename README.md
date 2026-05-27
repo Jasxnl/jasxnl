@@ -1,4 +1,5 @@
-<sub>Hey, congratulations!</sub> 
+<sub>`Hey, congratulations!`</sub> 
+
 
 You just found:  
 # Jason's GitHub
@@ -6,9 +7,9 @@ You just found:
 A constant WIP collection of repositories, labs, resources, writeups and tools related to:
 ```md
 - Cybersecurity
-- Offensive Security
+- OffSec
 - GRC
-- Automation
+- Automations
 - AI-assisted workflows
 ```
 
