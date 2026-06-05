@@ -7,7 +7,6 @@ You just found:
 A constant WIP collection of repositories, labs, resources, writeups and tools related to:
 ```md
 - Cybersecurity
-- OffSec
 - GRC
 - Automations
 - AI-assisted workflows
